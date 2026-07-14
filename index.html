@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rahma Rashad - CV</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grain"></div>
+<div class="glow glow-a"></div>
+<div class="glow glow-b"></div>
+<div class="glow glow-c"></div>
+
+<main class="sheet">
+
+  <!-- HERO  -->
+  <header class="hero card">
+    <div class="hero-photo-wrap">
+      <div class="photo-frame">
+        <img id="profile-photo" src="Rahma.jpeg" alt="Rahmaaa">
+      </div>
+    </div>
+
+    <div>
+      <h1 class="name">Rahma Rashad</h1>
+      <p class="role-line">
+        <span class="role-tag" data-track="security">Application Security</span>
+        <span class="role-tag" data-track="software">Software Development</span>
+        <span class="role-tag" data-track="ai">AI & Automation</span>
+      </p>
+
+      <ul class="contact-row">
+        <li>Giza, Egypt</li>
+        <li><a href="tel:+201550444664">+20 155 044 4664</a></li>
+        <li><a href="mailto:rahmarashad253@gmail.com">rahmarashad253@gmail.com</a></li>
+      </ul>
+      <ul class="link-row">
+        <li><a href="#" class="pill" target="_blank">Portfolio ↗</a></li>
+        <li><a href="https://github.com/rahmaaax" class="pill" target="_blank">GitHub ↗</a></li>
+        <li><a href="https://www.linkedin.com/in/rahma-rashad" class="pill" target="_blank">LinkedIn ↗</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!--  ABOUT + EDUCATION  -->
+  <section class="grid-2">
+    <div class="card about-card">
+      <h2 class="section-title"><span class="idx">01</span>Summary</h2>
+      <p class="about-text">
+        Cybersecurity graduate and full-stack builder who moves comfortably between three registers:
+        breaking web applications as a penetration tester, shipping production front ends for real
+        clients, and wiring LLMs, speech models, and ML pipelines into live systems. Grounded in the
+        OWASP Top 10 and secure coding practice, with a portfolio spanning threat modeling, malware
+        triage tooling, and an AI voice agent built for adaptive social-engineering simulations.
+        Comfortable owning a problem end-to-end, from architecture through to the write-up.
+      </p>
+    </div>
+    <div class="card edu-card">
+      <h2 class="section-title"><span class="idx">02</span>Education</h2>
+      <div>
+        <p class="edu-school">Arab Academy for Science, Technology &amp; Maritime Transport</p>
+        <p class="edu-degree">B.Sc. Computing &amp; Information Technology — Cybersecurity</p>
+        <div class="edu-meta">
+          <span>Giza, Egypt</span>
+          <span>2022 – 2026</span>
+          <span class="gpa">GPA 3.65 · Excellent</span>
+        </div>
+      </div>
+      <div class="cert-strip">
+        <p class="cert-label">Courses & Certifications</p>
+        <ul class="cert-list">
+          <li>CompTIA Security+ 701<time>2026</time></li>
+          <li>Google Foundations of UX Design<time>Expected 2026</time></li>
+          <li>Google Foundations of Cybersecurity<time>2025</time></li>
+          <li>ITI Secure Software Development Lifecycle<time>2025</time></li>
+          <li>ITI Front-End Web Development Summer Camp<time>2023</time></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE  -->
+  <section class="card exp-card">
+    <h2 class="section-title"><span class="idx">03</span>Experience</h2>
+    <div class="timeline" id="experience-list"></div>
+  </section>
+
+  <!-- TRACK SWITCHER  -->
+  <nav class="tabbar">
+    <button class="tab" data-tab="security" aria-selected="true">
+      <span>◆ security</span>
+    </button>
+    <button class="tab" data-tab="software" aria-selected="false">
+      <span>◆ software</span>
+    </button>
+    <button class="tab" data-tab="ai" aria-selected="false">
+      <span>◆ ai</span>
+    </button>
+    <span class="tab-indicator"></span>
+  </nav>
+
+  <!-- TAB PANELS -->
+  <section class="panels">
+    <article class="panel card" id="panel-security"></article>
+    <article class="panel card" id="panel-software" hidden></article>
+    <article class="panel card" id="panel-ai" hidden></article>
+  </section>
+
+  <footer class="foot">
+    <p>© 2026 Rahma Rashad.</p>
+  </footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

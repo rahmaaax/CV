@@ -1,0 +1,346 @@
+{
+  "EXPERIENCE": [
+    {
+      "role": "Information Technology Intern",
+      "org": "Horizon Egypt Developments",
+      "place": "New Cairo, Egypt",
+      "time": "July 2026 – Present",
+      "bullets": []
+    },
+    {
+      "role": "Penetration Tester Intern",
+      "org": "IP Protocol INC",
+      "place": "Cairo, Egypt",
+      "time": "July 2025 – November 2025",
+      "bullets": [
+        "Conducted web application penetration testing and vulnerability assessments, identifying authentication, session management, and input validation weaknesses aligned with the OWASP Top 10.",
+        "Performed network scanning, service enumeration, and threat analysis using Burp Suite, OWASP ZAP, Nmap, and Metasploit.",
+        "Assisted in building internal security tools and generating reports for remediation and risk assessment."
+      ]
+    },
+    {
+      "role": "Web Designer &amp; Developer",
+      "org": "Global Appraisal Tech",
+      "place": "Cairo, Egypt",
+      "time": "July 2024 – August 2025",
+      "bullets": [
+        "Independently redesigned three corporate websites, improving usability and design consistency.",
+        "Built and maintained live client sites on CMS platforms (Odoo, Duda), including gav.com.eg, gat.com.eg, feasibility.gat.com.eg, and pronusimportexport.com.",
+        "Developed secure front-end components and implemented authentication and session-management best practices.",
+        "Managed domain setup and deployment, and ensured security best practices during platform transitions across Cloudflare, Duda, and Odoo."
+      ]
+    },
+    {
+      "role": "Information Technology Intern",
+      "org": "Talaat Moustafa Group",
+      "place": "Cairo, Egypt",
+      "time": "August 2024",
+      "bullets": []
+    },
+    {
+      "role": "IT Intern",
+      "org": "Commercial International Bank (CIB)",
+      "place": "Cairo, Egypt",
+      "time": "July 2024",
+      "bullets": []
+    }
+  ],
+  "CV_DATA": {
+    "security": {
+      "label": "Application Security",
+      "accent": "#A177EA",
+      "accentSoft": "rgba(161,119,234,0.18)",
+      "kicker": "Clearance track — offensive &amp; defensive",
+      "intro": "Focused on breaking things safely: web app penetration testing, vulnerability assessment, and threat modeling against the OWASP Top 10.",
+      "projects": [
+        {
+          "name": "SOCIALARM — Human-Centric Cybersecurity Assessment Platform",
+          "tag": "Graduation Project",
+          "stack": "Python · FastAPI · Ollama · Deepgram · ElevenLabs · WebRTC · Flutter · React · MongoDB",
+          "bullets": [
+            "Built a platform for phishing simulation, AI-driven vishing assessments, and continuous user-presence monitoring to evaluate employee security awareness.",
+            "Implemented an AI voice agent using LLMs, STT, and TTS to run adaptive, real-time social-engineering simulations.",
+            "Built conversation management, behavioral risk scoring, and call-transcript generation feeding the platform's reporting system."
+          ]
+        },
+        {
+          "name": "Registry Analysis &amp; Monitoring Tool",
+          "tag": "Security tooling",
+          "stack": "Python · PyTorch · Transformers · Typer CLI",
+          "bullets": [
+            "Real-time Windows Registry monitor using AI/ML to detect anomalous and potentially malicious changes.",
+            "Trained a PyTorch model to assign threat scores, wired into a CLI/GUI workflow.",
+            "Generated HTML/CSV forensic reports for analyst hand-off."
+          ]
+        },
+        {
+          "name": "Threat Modeling &amp; Attack Trees",
+          "tag": "Security analysis",
+          "stack": "Microsoft Threat Modeling Tool",
+          "bullets": [
+            "Designed attack trees and threat models for a sample system, applying structured analysis to surface vulnerabilities and assess risk."
+          ]
+        },
+        {
+          "name": "VirusTotal Hash Intelligence Tool",
+          "tag": "Malware triage",
+          "stack": "Python · Tkinter · VirusTotal API",
+          "bullets": [
+            "GUI tool analyzing MD5 / SHA-1 / SHA-256 hashes, auto-identifying malware families, detection stats, and threat tags.",
+            "Generated contextual threat summaries to speed up investigation and triage."
+          ]
+        },
+        {
+          "name": "Nomi — Secure Diary",
+          "tag": "Blockchain",
+          "stack": "Solidity · Ethereum · MetaMask · Web3",
+          "bullets": [
+            "Decentralized diary dApp using Ethereum smart contracts for tamper-resistant storage.",
+            "Integrated MetaMask/Web3 authentication; addressed access control and input validation risks in the contract."
+          ]
+        }
+      ],
+      "skills": [
+        {
+          "group": "Cybersecurity",
+          "items": [
+            "Penetration Testing",
+            "Web App Security",
+            "OWASP Top 10",
+            "Malware Analysis",
+            "DFIR",
+            "Threat Modeling",
+            "Vulnerability Scanning",
+            "Exploitation",
+            "Privilege Escalation"
+          ]
+        },
+        {
+          "group": "Programming",
+          "items": [
+            "Python",
+            "Bash",
+            "Java",
+            "C"
+          ]
+        },
+        {
+          "group": "Tools",
+          "items": [
+            "Nmap",
+            "Wireshark",
+            "Metasploit",
+            "Hydra",
+            "Burp Suite",
+            "OWASP ZAP",
+            "John the Ripper",
+            "Hashcat",
+            "LinPEAS",
+            "WinPEAS",
+            "Volatility 3",
+            "SQL Server"
+          ]
+        },
+        {
+          "group": "Web",
+          "items": [
+            "HTML/CSS/JS",
+            "Angular",
+            "React",
+            "SEO"
+          ]
+        }
+      ]
+    },
+    "ai": {
+      "label": "AI &amp; Automation",
+      "accent": "#C15FD8",
+      "accentSoft": "rgba(193,95,216,0.18)",
+      "kicker": "Systems track — LLMs, speech, ML",
+      "intro": "Wiring language models, speech pipelines, and trained ML models into real-time, user-facing systems.",
+      "projects": [
+        {
+          "name": "SOCIALARM — Human-Centric Cybersecurity Assessment Platform",
+          "tag": "Graduation Project",
+          "stack": "Python · FastAPI · React · Flutter · Ollama · Deepgram · ElevenLabs · MongoDB · WebRTC",
+          "bullets": [
+            "AI-powered assessment platform combining LLMs, voice tech, web apps, and real-time analytics to evaluate security awareness.",
+            "Built a real-time AI voice interaction module over WebRTC for low-latency conversation with an AI backend.",
+            "Designed RESTful APIs in FastAPI for auth, session handling, event processing, and integration.",
+            "Built React (web) and Flutter (mobile/desktop) dashboards for campaign management and analytics.",
+            "Integrated Ollama (LLM inference), Deepgram (STT), ElevenLabs (TTS), and MongoDB for real-time storage."
+          ]
+        },
+        {
+          "name": "Registry Analysis &amp; Monitoring Tool",
+          "tag": "Applied ML",
+          "stack": "Python · PyTorch · Transformers · Typer CLI",
+          "bullets": [
+            "Real-time Windows Registry monitor using ML to flag anomalous, potentially malicious modifications.",
+            "Trained a PyTorch model to score threats and identify attack patterns.",
+            "Generated HTML/CSV forensic reports via Jinja templates."
+          ]
+        },
+        {
+          "name": "QuickDraw — Sketch Recognition",
+          "tag": "Computer vision",
+          "stack": "Python · Machine Learning · Computer Vision",
+          "bullets": [
+            "Interactive app using a trained model to classify user-drawn sketches in real time.",
+            "Built image preprocessing and prediction pipeline for instant visual feedback."
+          ]
+        },
+        {
+          "name": "VirusTotal Hash Intelligence Tool",
+          "tag": "Threat intel",
+          "stack": "Python · Tkinter · VirusTotal API",
+          "bullets": [
+            "Threat-intel tool analyzing file hashes and generating automated malware summaries."
+          ]
+        },
+        {
+          "name": "Nomi — Secure Web Application",
+          "tag": "Blockchain",
+          "stack": "Solidity · Ethereum · MetaMask · Web3.js",
+          "bullets": [
+            "Decentralized diary app with MetaMask login and Web3.js contract interactions from the frontend."
+          ]
+        }
+      ],
+      "skills": [
+        {
+          "group": "AI &amp; Intelligent Systems",
+          "items": [
+            "LLM Integration",
+            "AI Agent Workflows",
+            "Prompt Engineering",
+            "PyTorch",
+            "Machine Learning",
+            "Computer Vision",
+            "Ollama",
+            "Deepgram",
+            "ElevenLabs"
+          ]
+        },
+        {
+          "group": "Software Development",
+          "items": [
+            "Python",
+            "FastAPI",
+            "REST APIs",
+            "React",
+            "Flutter",
+            "MongoDB",
+            "Git",
+            "SQL"
+          ]
+        },
+        {
+          "group": "Security",
+          "items": [
+            "Application Security",
+            "Threat Modeling",
+            "OWASP Top 10",
+            "Penetration Testing",
+            "Secure SDLC"
+          ]
+        }
+      ]
+    },
+    "software": {
+      "label": "Software Development",
+      "accent": "#7A6EE0",
+      "accentSoft": "rgba(122,110,224,0.18)",
+      "kicker": "Build track — frontend &amp; product",
+      "intro": "Shipping responsive, production-ready interfaces — from client CMS sites to full frontend applications.",
+      "projects": [
+        {
+          "name": "SOCIALARM — Human-Centric Cybersecurity Assessment Platform",
+          "tag": "Graduation Project",
+          "stack": "React · Flutter · FastAPI · Python · MongoDB · WebRTC",
+          "bullets": [
+            "Built a full-stack distributed application for real-time security simulation and interaction tracking across web, mobile, and backend services.",
+            "Built a real-time AI voice interaction module over WebRTC for low-latency user ↔ AI communication.",
+            "Implemented backend services in Python/FastAPI with RESTful APIs for auth, session handling, and event processing.",
+            "Built frontend dashboards in React (web) and Flutter (desktop/mobile) for campaign management and analytics.",
+            "Designed a modular architecture with separate services for voice, interaction tracking, and analytics."
+          ]
+        },
+        {
+          "name": "Velvet — E-commerce Web Application",
+          "tag": "Frontend",
+          "stack": "Angular · JavaScript",
+          "bullets": [
+            "Responsive e-commerce site with product browsing, filtering, and cart functionality.",
+            "Built login/registration authentication flows.",
+            "Designed a modular, reusable component structure.",
+            "Implemented dynamic UI behavior with Angular services."
+          ]
+        },
+        {
+          "name": "Pacman Game",
+          "tag": "Desktop app",
+          "stack": "Java · Swing · AWT",
+          "bullets": [
+            "Fully playable Pacman built with Java Swing/AWT.",
+            "Implemented collision detection, animations, and keyboard controls using OOP principles."
+          ]
+        },
+        {
+          "name": "Nomi — Secure Web Application",
+          "tag": "Blockchain-enabled",
+          "stack": "Solidity · MetaMask · Web3.js",
+          "bullets": [
+            "Decentralized web app with user authentication and secure data-storage logic.",
+            "Built the frontend and integrated MetaMask for login and transactions.",
+            "Designed UI flows for creating, accessing, and managing private diary entries.",
+            "Connected frontend to the blockchain backend via Web3.js."
+          ]
+        }
+      ],
+      "skills": [
+        {
+          "group": "Web Development",
+          "items": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "TypeScript",
+            "Angular",
+            "React",
+            "Responsive Design",
+            "Component Architecture"
+          ]
+        },
+        {
+          "group": "Tools &amp; Version Control",
+          "items": [
+            "Git",
+            "GitHub",
+            "REST APIs",
+            "Linux basics"
+          ]
+        },
+        {
+          "group": "Platforms &amp; Deployment",
+          "items": [
+            "Odoo",
+            "Duda",
+            "Cloudflare",
+            "SEO",
+            "Google Analytics"
+          ]
+        },
+        {
+          "group": "Programming",
+          "items": [
+            "Python",
+            "Java",
+            "C",
+            "SQL"
+          ]
+        }
+      ]
+    }
+  }
+}
